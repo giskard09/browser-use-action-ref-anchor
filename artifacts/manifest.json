@@ -1,0 +1,99 @@
+{
+  "action_ref": "79b381ac6a802fbabe71f3c350dcf91dc92cc2f84d2b32aaa998448538714936",
+  "anchor_chain": "Base mainnet (chainId 8453)",
+  "anchor_ref_bytes32": "0x79b381ac6a802fbabe71f3c350dcf91dc92cc2f84d2b32aaa998448538714936",
+  "anchor_registry": "0x49fEcA52bC634a9Ab773226D16619deC547794aa",
+  "browser_use_fingerprint_algo": "sha256(json.dumps(payload, sort_keys=True, default=str))[:16] over {final_result, final_status, steps: [normalized step w/ result]} \u2014 reproduced byte-exact from browser-use/browser-use#4927 (browser_use/agent/views.py:_trace_fingerprint/_trace_replay_key/_normalized_trace_step/_trace_domain). Truncated to 16 hex chars (64 bits), computed and checkable only against a trace file whoever holds it says is genuine \u2014 this worked example's action_ref/result_digest let a third party recompute the same fingerprint/replay_key from declared JSON and check a public, permissionless, operator-independent on-chain timestamp for it.",
+  "envelope": {
+    "action_ref": "79b381ac6a802fbabe71f3c350dcf91dc92cc2f84d2b32aaa998448538714936",
+    "capability": "agent.to_run_trace",
+    "generated_at_utc": "2026-07-21T14:00:00.000Z",
+    "hash_algo": "sha256",
+    "packet_version": "1.0",
+    "params_digest": "ba1d5a53047c454f10202b4a95fbf7c9925db3e3f0054ae975b51ecfcc5b436b",
+    "preimage": {
+      "action_type": "browser_use.agent.to_run_trace",
+      "agent_id": "worked-example.browser-use-action-ref-anchor",
+      "scope": "browser-use:agent:AgentHistoryList:to_run_trace:pr:4927",
+      "timestamp": "2026-07-21T14:00:00.000Z"
+    },
+    "preimage_format": "jcs-rfc8785-v1",
+    "result_digest": "192c9e885dbba785990dd6ba1f357f5f43068576df5abc0949d691c164b59189"
+  },
+  "fixture_id": "browser-use-agent-run-trace-worked-example",
+  "jcs_payload": "{\"action_type\":\"browser_use.agent.to_run_trace\",\"agent_id\":\"worked-example.browser-use-action-ref-anchor\",\"scope\":\"browser-use:agent:AgentHistoryList:to_run_trace:pr:4927\",\"timestamp\":\"2026-07-21T14:00:00.000Z\"}",
+  "params": {
+    "final_result": "order deadbeef-order-id confirmed",
+    "steps": [
+      {
+        "action_index": 0,
+        "action_payload": {
+          "index": 1,
+          "text": "deadbeef-buy-button"
+        },
+        "action_type": "click_element",
+        "duration_seconds": 1.42,
+        "error": null,
+        "result": "clicked deadbeef-buy-button",
+        "screenshot_ref": "screenshot_deadbeef_step0.png",
+        "step_index": 0,
+        "step_outcome": "success",
+        "timestamp": "2026-07-21T14:00:00.000Z",
+        "title": "Deadbeef Example Checkout",
+        "url": "https://deadbeef.example.com/checkout"
+      },
+      {
+        "action_index": 1,
+        "action_payload": {
+          "success": true,
+          "text": "order deadbeef-order-id confirmed"
+        },
+        "action_type": "done",
+        "duration_seconds": 0.87,
+        "error": null,
+        "result": "order deadbeef-order-id confirmed",
+        "screenshot_ref": "screenshot_deadbeef_step1.png",
+        "step_index": 1,
+        "step_outcome": "done",
+        "timestamp": "2026-07-21T14:00:03.000Z",
+        "title": "Deadbeef Example Order Confirmed",
+        "url": "https://deadbeef.example.com/checkout/confirm"
+      }
+    ],
+    "total_duration_seconds": 2.29
+  },
+  "preimage": {
+    "action_type": "browser_use.agent.to_run_trace",
+    "agent_id": "worked-example.browser-use-action-ref-anchor",
+    "scope": "browser-use:agent:AgentHistoryList:to_run_trace:pr:4927",
+    "timestamp": "2026-07-21T14:00:00.000Z"
+  },
+  "provenance": "Synthetic worked example. Trace step/summary shapes and the fingerprint/replay_key algorithm are modeled on and byte-reproduce browser-use/browser-use#4927's own public diff (AgentRunTraceStep, AgentRunTraceSummary, AgentRunTrace, _trace_fingerprint, _trace_replay_key, _normalized_trace_step, _trace_domain). NOT captured from a running browser-use Agent session, a real browser, or any real page. All URLs, action payloads, screenshot refs and results are synthetic 'deadbeef' placeholders. No claim that browser-use has merged #4927, emits action_ref today, or has integrated/adopted/endorsed this pattern.",
+  "result": {
+    "action_count": 2,
+    "action_counts": {
+      "click_element": 1,
+      "done": 1
+    },
+    "done_count": 1,
+    "error_count": 0,
+    "failure_category": null,
+    "failure_stage": null,
+    "final_status": "success",
+    "fingerprint": "465743dd7c8ff058",
+    "outcome_counts": {
+      "done": 1,
+      "success": 1
+    },
+    "recommendations": [
+      "Use fingerprint and replay key to compare this run against future regressions."
+    ],
+    "replay_key": "39f8a6d72d04d0bb",
+    "risk_flags": [],
+    "step_count": 2,
+    "unique_domains": [
+      "deadbeef.example.com"
+    ]
+  },
+  "spec": "action-ref-v1 (argentum-core, docs/spec/action-ref.md)"
+}

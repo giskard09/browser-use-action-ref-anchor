@@ -1,0 +1,13 @@
+{
+  "description": "On-chain anchor of the action_ref produced in this repo.",
+  "provenance_disclaimer": "The anchored ref is action_ref derived per action-ref-v1 for a synthetic browser-use AgentHistoryList.to_run_trace() call modeled byte-exact on browser-use/browser-use#4927's public diff. NOT produced by a live browser-use Agent session or a real browser run; no adoption or endorsement by browser-use is implied. #4927 was open (not merged) at anchor time.",
+  "anchor_ref_bytes32": "0x79b381ac6a802fbabe71f3c350dcf91dc92cc2f84d2b32aaa998448538714936",
+  "registry": "0x49fEcA52bC634a9Ab773226D16619deC547794aa",
+  "chain": "Base mainnet (chainId 8453)",
+  "function": "anchor(bytes32)",
+  "event": "Anchored(bytes32 indexed ref, address indexed anchoredBy, uint256 timestamp)",
+  "tx": "0xc25408555656a6a005b91e86f5f72aa51399a6d37461dc8926462e29b3413013",
+  "block": 48924902,
+  "anchored_by": "Rama operator wallet",
+  "anchored_at_utc": "2026-07-21T13:05:51Z"
+}
