@@ -27,6 +27,9 @@ spec and `#4927`'s own public diff.
 > `deadbeef` placeholders. Nothing here — on-chain or in this repo —
 > implies that browser-use has merged `#4927`, or integrated, endorsed, or
 > adopted `action_ref`.
+>
+> **Update, 2026-12-22:** PR `#4927` was closed as stale on 2026-08-19 and was
+> not merged.
 
 ## The gap this closes
 
